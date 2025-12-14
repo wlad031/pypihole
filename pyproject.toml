@@ -1,3 +1,7 @@
+[build-system]
+requires = ["setuptools>=75", "wheel"]
+build-backend = "setuptools.build_meta"
+
 [project]
 name = "pypihole"
 version = "0.1.0"
@@ -22,3 +26,8 @@ Homepage = "https://github.com/wlad031/pypihole"
 Repository = "https://github.com/wlad031/pypihole"
 Issues = "https://github.com/wlad031/pypihole/issues"
 
+[tool.setuptools]
+package-dir = {"" = "src"}
+
+[tool.setuptools.packages.find]
+where = ["src"]
