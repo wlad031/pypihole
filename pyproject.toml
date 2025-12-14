@@ -1,0 +1,24 @@
+[project]
+name = "pypihole"
+version = "0.1.0"
+description = "Small Python client for Pi-hole v6 HTTP API (SID auth) with CNAME management."
+
+readme = "README.md"
+requires-python = ">=3.13"
+license = { text = "MIT" }
+
+authors = [
+  { name = "Vladislav Gerasimov", email = "me@vgerasimov.dev" },
+]
+
+keywords = ["pihole", "dns", "cname", "homelab", "api"]
+
+dependencies = [
+  "requests>=2.31",
+]
+
+[project.urls]
+Homepage = "https://github.com/wlad031/pypihole"
+Repository = "https://github.com/wlad031/pypihole"
+Issues = "https://github.com/wlad031/pypihole/issues"
+
